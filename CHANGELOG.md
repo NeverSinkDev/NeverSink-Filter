@@ -8,6 +8,22 @@ Major thanks to all [Patreon](https://www.patreon.com/Neversink) supports to hel
 Suggestions and feedback is highly welcome! Please take a moment to write in our [DISCORD](https://discord.gg/zFEx92a).
 
 ----------------------------------
+# **VERSION 8.21.2** - BaseType + Economy Update
+----------------------------------
+
+This is the economy update for the Covens of Umbra league, but it also comes with a full rework and refinement of the basetypes.
+
+I apologize for the late stable update this league, but with 30+ smaller patches and PoE2 activities at the same time, this league has been a bit more stressful to handle and I needed the time to design and flesh out the new basetype tiering.
+
+# CHANGES:
+- Retiered all 20+ sections (uniques, curency, div cards etc). Barring drastic changes, new content and bugs, this is now the stable tiering for the league. Eco filters will of course keep receiving updates
+- Due to major changes to basetype tiering this league: Fully reworked the way the filter works with NORMAL, RARE and MAGIC endgame items. 
+- The main change is that they're all driven by the same tiering system now and are now much more easy to customize and change on FilterBlade
+- Additionally the priorities have been streamlined
+- Unidentified Tiered Magic Item treatment has been overhauled
+- All exotic basetypes (special bases that don't typically drop from random monsters in maps), such as Heist bases, Talismans, Expedition bases have been further retiered
+
+----------------------------------
 # **VERSION 8.21.1** - New orbs, better exotic item tiering
 ----------------------------------
 
